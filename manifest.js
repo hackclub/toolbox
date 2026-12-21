@@ -531,7 +531,7 @@ export default [
         description: 'An experimental service providing unlimited IP address geolocation and metadata for free, for teens in Hack Club.',
         icon: 'pin-fill',
         external: true,
-        url: 'https://ip.hackclub.com',
+        url: 'https://geocoder.hackclub.com',
         forUseBy: 'everyone'
       },
       {
