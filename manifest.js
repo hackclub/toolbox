@@ -4,48 +4,6 @@
 // status at https://hackclub.com/api/v1/events).
 export default [
   {
-    category: 'Start Here',
-    color: 'primary',
-    icon: 'welcome',
-    items: [
-      {
-        name: 'Hack Club Merch',
-        description: 'Get Hack Club themed swag and promotional material for free!',
-        img: 'https://cdn.hackclub.com/01a150be-14bb-7697-8b7a-d0f4e7d0b2e8/stickers.webp',
-        background: '#ec3750',
-        titleColor: '#ffffff',
-        descriptionColor: '#ffffff',
-        external: true,
-        url: 'https://merch.hackclub.com',
-        fancy: true
-      },
-      {
-        name: 'AI',
-        description:
-          'Free AI API for Hack Clubbers to use in projects (based on OpenRouter). Needs an ID check.',
-        icon: 'code',
-        external: true,
-        url: 'https://ai.hackclub.com',
-        forUseBy: 'everyone',
-        fancy: true,
-        background: '#1a1025',
-        titleColor: '#e9d5ff',
-        descriptionColor: '#c4b5fd',
-        slack: { name: 'hackclub-ai', id: 'C099S1LLFFU' }
-      },
-      {
-        name: 'CDN',
-        description:
-          'Free image and video hosting, with permanent links for your websites',
-        icon: 'download',
-        external: true,
-        url: 'https://cdn.hackclub.com',
-        forUseBy: 'everyone',
-        slack: { name: 'cdn', id: 'C016DEDUL87' }
-      }
-    ]
-  },
-  {
     category: 'YSWS Programs',
     color: 'green',
     icon: 'bolt',
@@ -206,6 +164,30 @@ export default [
     icon: 'hdd-stack',
     items: [
       {
+        name: 'AI',
+        description:
+          'Free AI API for Hack Clubbers to use in projects (based on OpenRouter). Needs an ID check.',
+        icon: 'code',
+        external: true,
+        url: 'https://ai.hackclub.com',
+        forUseBy: 'everyone',
+        fancy: true,
+        background: '#1a1025',
+        titleColor: '#e9d5ff',
+        descriptionColor: '#c4b5fd',
+        slack: { name: 'hackclub-ai', id: 'C099S1LLFFU' }
+      },
+      {
+        name: 'CDN',
+        description:
+          'Free image and video hosting, with permanent links for your websites',
+        icon: 'download',
+        external: true,
+        url: 'https://cdn.hackclub.com',
+        forUseBy: 'everyone',
+        slack: { name: 'cdn', id: 'C016DEDUL87' }
+      },
+      {
         name: 'Vert.sh',
         description:
           'Open-source, bloat-free file converter, created by a Hack Clubber!',
@@ -314,6 +296,17 @@ export default [
     color: 'orange',
     icon: 'bag',
     items: [
+      {
+        name: 'Hack Club Merch',
+        description: 'Get Hack Club themed swag and promotional material for free!',
+        img: 'https://cdn.hackclub.com/01a150be-14bb-7697-8b7a-d0f4e7d0b2e8/stickers.webp',
+        background: '#ec3750',
+        titleColor: '#ffffff',
+        descriptionColor: '#ffffff',
+        external: true,
+        url: 'https://merch.hackclub.com',
+        fancy: true
+      },
       {
         name: 'GitHub Education',
         description:
