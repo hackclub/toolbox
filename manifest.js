@@ -130,18 +130,6 @@ export default [
         fancy: true
       },
       {
-        name: 'Keeb',
-        description:
-          'Keeb is a YSWS where you can make a keyboard from scratch. Start with nothing, design everything, add an optional twist, and build it yourself!',
-        img: '/cards/keeb_logo.png',
-        background: '#ae1e1e',
-        titleColor: '#ffffff',
-        descriptionColor: 'white',
-        external: true,
-        url: 'https://keeb.hackclub.com',
-        fancy: true
-      },
-      {
         name: "Hackcraft",
         description: "Make a Minecraft mod, get Minecraft or another game!",
         img: "/cards/hackcraft.png",
@@ -326,15 +314,6 @@ export default [
         forUseBy: 'everyone'
       },
       {
-        name: 'Gas Fund',
-        description:
-          'Drive to any high school hackathon and get the cost of gas reimbursed',
-        icon: 'briefcase',
-        external: true,
-        url: 'https://gas.hackclub.com/',
-        forUseBy: 'everyone'
-      },
-      {
         name: 'Hackathons Page',
         description:
           'Everything you need to know to run an amazing event, all in one place',
@@ -394,17 +373,8 @@ export default [
         background: '#06001C',
         titleColor: '#A633D6',
         descriptionColor: '#FFFFFF',
-        slack: {name: 'nest', id: 'C056WDR3MQR' },
+        slack: { name: 'nest', id: 'C056WDR3MQR' },
         forUseBy: 'everyone'
-      },
-      {
-        name: 'Scrapbook',
-        description: 'Post devlogs about what you are building, for the world to see.',
-        icon: 'photo-fill',
-        external: true,
-        url: 'https://scrapbook.hackclub.com',
-        forUseBy: 'everyone',
-        slack: { name: 'scrapbook', id: 'C01504DCLVD' }
       },
       {
         name: 'Minecraft Server',
@@ -519,14 +489,6 @@ export default [
         forUseBy: 'clubbers'
       },
       {
-        name: 'Hackathons',
-        description: 'Find hackathons to attend',
-        icon: 'crosshairs',
-        external: true,
-        url: 'https://hackathons.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      {
         name: 'IP',
         description: 'An experimental service providing unlimited IP address geolocation and metadata for free, for teens in Hack Club.',
         icon: 'pin-fill',
@@ -598,14 +560,6 @@ export default [
         url: 'https://school-toolbox.hackclub.com',
         forUseBy: 'leaders'
       },
-      {
-        name: 'Stickers',
-        description: 'Get a box of stickers for your next meeting or event',
-        icon: 'sticker',
-        external: true,
-        url: 'https://forms.hackclub.com/club-stickers',
-        forUseBy: 'leaders'
-      }
     ]
   }
 ]
