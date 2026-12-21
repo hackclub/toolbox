@@ -527,14 +527,6 @@ export default [
         forUseBy: 'everyone'
       },
       {
-        name: 'IP',
-        description: 'An experimental service providing unlimited IP address geolocation and metadata for free, for teens in Hack Club.',
-        icon: 'pin-fill',
-        external: true,
-        url: 'https://geocoder.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      {
         name: 'CDN',
         description: '50GB of free image and video hosting, with permanent links for your websites',
         icon: 'download',
