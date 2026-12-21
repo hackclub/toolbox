@@ -237,7 +237,7 @@ export default [
         description: 'Unlimited IP address geolocation and metadata lookups',
         icon: 'pin-fill',
         external: true,
-        url: 'https://ip.hackclub.com',
+        url: 'https://geocoder.hackclub.com',
         forUseBy: 'everyone'
       },
       {
