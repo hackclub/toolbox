@@ -241,14 +241,6 @@ export default [
         fancy: true
       },
       {
-        name: 'IP',
-        description: 'Unlimited IP address geolocation and metadata lookups',
-        icon: 'pin-fill',
-        external: true,
-        url: 'https://ip.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      {
         name: 'Mail',
         description: 'Check what mail from Hack Club is on its way :)',
         icon: 'email-fill',
