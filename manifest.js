@@ -164,9 +164,9 @@ export default [
         slack: { name: 'cdn', id: 'C016DEDUL87' }
       },
       {
-        name: 'Vert.sh',
+        name: 'Convert',
         description:
-          'Open-source, bloat-free file converter, created by a Hack Clubber!',
+          'Convert all the files! An on-device converter for 300+ file types, powered by VERT.',
         img: 'https://cdn.hackclub.com/01a130c4-888b-7aeb-9fbb-d49338abe17d/VERT_vert.avif',
         background: '#17171d',
         titleColor: '#ffffff',
@@ -174,6 +174,14 @@ export default [
         external: true,
         url: 'https://convert.hackclub.com/',
         fancy: true
+      },
+      {
+        name: 'Cobalt',
+        description: 'Save videos and audio from your favorite sites, with no ads or tracking',
+        icon: 'cloud-download',
+        external: true,
+        url: 'https://cobalt.hackclub.com/',
+        forUseBy: 'everyone'
       },
       {
         name: 'Nest',
