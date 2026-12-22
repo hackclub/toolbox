@@ -462,6 +462,20 @@ export default [
         external: 'true',
         url: 'https://auth.hackclub.com/',
       },
+      {
+        name: 'Convert',
+        description: 'Convert all the files! An on-device converter for 300+ file types.',
+        icon: 'transfers-horizontal',
+        external: 'true',
+        url: 'https://convert.hackclub.com/',
+      },
+      {
+        name: 'Cobalt',
+        description: 'Media downloader supporting X, Youtube and more!',
+        icon: 'cloud-download',
+        external: 'true',
+        url: 'https://cobalt.hackclub.com/',
+      },
     ]
   },
   {
