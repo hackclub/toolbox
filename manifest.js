@@ -1,16 +1,17 @@
 // Categories loosely mirror https://clubs.hackclub.com/resources, which is
-// where most of this content now lives. Limited-time programs go at the end
-// of 'YSWS Programs' / 'Hackathons': remove them once they end (check the
-// status at https://hackclub.com/api/v1/events).
+// where most of this content now lives. YSWS programs and hackathon events
+// aren't listed individually: link to https://hackclub.com/programs instead,
+// which is always up to date.
 export default [
   {
-    category: 'YSWS Programs',
+    category: 'Programs',
     color: 'green',
     icon: 'bolt',
     items: [
       {
-        name: 'YSWS Programs',
-        description: 'Check out every ongoing and upcoming Hack Club YSWS program!',
+        name: 'Hack Club Programs',
+        description:
+          'Every ongoing and upcoming YSWS program and hackathon, always up to date!',
         img: '/cards/white_flag.svg',
         background: '#000',
         titleColor: 'red',
@@ -18,118 +19,6 @@ export default [
         external: true,
         fancy: true,
         url: 'https://hackclub.com/programs',
-        forUseBy: 'everyone'
-      },
-      {
-        name: 'Sprig',
-        description:
-          'Join hundreds of teenagers making tile-based JavaScript games',
-        img: '/cards/sprig.png',
-        background: '#000',
-        titleColor: 'green',
-        descriptionColor: 'white',
-        external: true,
-        url: 'https://sprig.hackclub.com',
-        fancy: true
-      },
-      {
-        name: 'Web Development YSWSs',
-        description: 'Our web development You Ship, We Ships!',
-        icon: 'web',
-        external: true,
-        url: 'https://webdev.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      {
-        name: 'CAD YSWSs',
-        description: 'Our 3D modeling You Ship, We Ships!',
-        icon: '3d-rotate',
-        external: true,
-        url: 'https://cad.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      // Limited-time YSWSs start here
-      {
-        name: 'Fabricate',
-        description:
-          'Learn engineering with up to $500 in funding and the tools you need to build out your workshop. Ends December 31!',
-        img: '/cards/fabricate-logo.png',
-        imgSx: { transform: 'scale(2.5)', transformOrigin: 'left center' },
-        background: '/cards/fabricate-bg.png',
-        titleColor: '#FFFFFF',
-        descriptionColor: '#ffffffdc',
-        arrowColor: '#FFFFFF',
-        external: true,
-        url: 'https://fabricate.hackclub.com/?utm_source=toolbox',
-        fancy: true
-      },
-      {
-        name: 'Forge',
-        description:
-          'Design and build hardware projects - get funding for parts. Ends January 1!',
-        img: '/cards/forge-logo.png',
-        imgSx: { transform: 'scale(1.4)', transformOrigin: 'left center' },
-        background: '/cards/forge-bg.png',
-        titleColor: '#ecdec3',
-        descriptionColor: '#ecdec3',
-        arrowColor: '#ecdec3',
-        external: true,
-        url: 'https://forge.hackclub.com/',
-        fancy: true
-      },
-      {
-        name: 'Hackcraft',
-        description: 'Make a Minecraft mod, get Minecraft or another game! Ends December 31!',
-        img: '/cards/hackcraft.png',
-        background: '#30AE1F',
-        titleColor: '#FFFFFF',
-        descriptionColor: '#FFFFFF',
-        external: true,
-        url: 'https://hackcraft.hackclub.com/',
-        fancy: true
-      }
-    ]
-  },
-  {
-    category: 'Hackathons',
-    color: '#FF2800',
-    icon: 'event-code',
-    items: [
-      {
-        name: 'PHANTOM',
-        description:
-          'Build creative projects, then travel to an escape room hackathon in Philadelphia.',
-        img: 'https://phantom.hackclub.com/favicon.svg',
-        background:
-          'https://cdn.hackclub.com/01a096d5-6bdc-71fc-97b0-036729b96a45/bg.png',
-        external: true,
-        url: 'https://phantom.hackclub.com/?utm_source=toolbox',
-        fancy: true
-      },
-      {
-        name: 'Hackathons',
-        description: 'Find high school hackathons near you!',
-        icon: 'crosshairs',
-        external: true,
-        url: 'https://hackathons.hackclub.com',
-        forUseBy: 'everyone'
-      },
-      {
-        name: 'Run a Hackathon',
-        description:
-          'Everything you need to know to run an amazing event, all in one place',
-        icon: 'event-check',
-        external: true,
-        url: 'https://hackclub.com/hackathons/',
-        forUseBy: 'everyone'
-      },
-      {
-        name: 'Gas Fund',
-        description:
-          'Drive to any high school hackathon and get the cost of gas reimbursed',
-        icon: 'briefcase',
-        external: true,
-        url: 'https://gas.hackclub.com/',
         forUseBy: 'everyone'
       }
     ]
@@ -347,6 +236,32 @@ export default [
     color: 'cyan',
     icon: 'explore',
     items: [
+      {
+        name: 'Hackathons',
+        description: 'Find high school hackathons near you!',
+        icon: 'crosshairs',
+        external: true,
+        url: 'https://hackathons.hackclub.com',
+        forUseBy: 'everyone'
+      },
+      {
+        name: 'Run a Hackathon',
+        description:
+          'Everything you need to know to run an amazing event, all in one place',
+        icon: 'event-check',
+        external: true,
+        url: 'https://hackclub.com/hackathons/',
+        forUseBy: 'everyone'
+      },
+      {
+        name: 'Gas Fund',
+        description:
+          'Drive to any high school hackathon and get the cost of gas reimbursed',
+        icon: 'briefcase',
+        external: true,
+        url: 'https://gas.hackclub.com/',
+        forUseBy: 'everyone'
+      },
       {
         name: 'Branding & Logos',
         description: 'Orpheus for all! Make anything Hack Club branded',
