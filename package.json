@@ -9,7 +9,7 @@
     "@emotion/styled": "^11.10.5",
     "@hackclub/icons": "^0.2.2",
     "@hackclub/meta": "^1.1.32",
-    "@hackclub/theme": "^1.1.0",
+    "@hackclub/theme": "^2.1.0",
     "@theme-ui/mdx": "^0.17.2",
     "airtable": "^0.12.2",
     "fuzzaldrin": "^2.1.0",
